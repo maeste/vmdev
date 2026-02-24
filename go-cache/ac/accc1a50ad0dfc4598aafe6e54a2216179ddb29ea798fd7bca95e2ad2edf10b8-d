@@ -1,0 +1,4 @@
+./claude_template.go
+./template.go
+./template_bench_test.go
+./template_test.go

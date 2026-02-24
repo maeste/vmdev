@@ -1,0 +1,6 @@
+# test log
+getenv HOME
+getenv TMPDIR
+open /tmp/claude/TestTempFileCreation2213688921/001/test.txt
+stat /tmp/claude/TestTempFileCreation2213688921/001/test.txt
+open /tmp/claude

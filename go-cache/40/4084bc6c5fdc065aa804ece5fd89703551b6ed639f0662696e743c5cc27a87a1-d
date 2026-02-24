@@ -1,0 +1,58 @@
+=== RUN   TestVMConfig
+=== RUN   TestVMConfig/basic_config
+=== RUN   TestVMConfig/config_with_runtimes
+=== RUN   TestVMConfig/config_with_AI_provider
+=== RUN   TestVMConfig/full_config
+--- PASS: TestVMConfig (0.00s)
+    --- PASS: TestVMConfig/basic_config (0.00s)
+    --- PASS: TestVMConfig/config_with_runtimes (0.00s)
+    --- PASS: TestVMConfig/config_with_AI_provider (0.00s)
+    --- PASS: TestVMConfig/full_config (0.00s)
+=== RUN   TestGlobalConfig
+--- PASS: TestGlobalConfig (0.00s)
+=== RUN   TestPathsConfig
+=== RUN   TestPathsConfig/absolute_paths
+--- PASS: TestPathsConfig (0.00s)
+    --- PASS: TestPathsConfig/absolute_paths (0.00s)
+=== RUN   TestDefaultsConfig
+--- PASS: TestDefaultsConfig (0.00s)
+=== RUN   TestTemplate
+=== RUN   TestTemplate/basic_template
+=== RUN   TestTemplate/template_with_requirements
+=== RUN   TestTemplate/template_with_variables
+=== RUN   TestTemplate/template_with_runtimes
+--- PASS: TestTemplate (0.00s)
+    --- PASS: TestTemplate/basic_template (0.00s)
+    --- PASS: TestTemplate/template_with_requirements (0.00s)
+    --- PASS: TestTemplate/template_with_variables (0.00s)
+    --- PASS: TestTemplate/template_with_runtimes (0.00s)
+=== RUN   TestVMStatus
+=== RUN   TestVMStatus/stopped
+=== RUN   TestVMStatus/running
+=== RUN   TestVMStatus/building
+=== RUN   TestVMStatus/error
+--- PASS: TestVMStatus (0.00s)
+    --- PASS: TestVMStatus/stopped (0.00s)
+    --- PASS: TestVMStatus/running (0.00s)
+    --- PASS: TestVMStatus/building (0.00s)
+    --- PASS: TestVMStatus/error (0.00s)
+=== RUN   TestVMInfo
+--- PASS: TestVMInfo (0.00s)
+=== RUN   TestRuntime
+=== RUN   TestRuntime/python_runtime
+=== RUN   TestRuntime/nodejs_runtime
+--- PASS: TestRuntime (0.00s)
+    --- PASS: TestRuntime/python_runtime (0.00s)
+    --- PASS: TestRuntime/nodejs_runtime (0.00s)
+=== RUN   TestAIProviderConfig
+--- PASS: TestAIProviderConfig (0.00s)
+=== RUN   TestYAMLUnmarshal
+--- PASS: TestYAMLUnmarshal (0.00s)
+=== RUN   TestYAMLMarshal
+--- PASS: TestYAMLMarshal (0.00s)
+=== RUN   TestYAMLUnmarshal_InvalidData
+--- PASS: TestYAMLUnmarshal_InvalidData (0.00s)
+=== RUN   TestYAMLMarshal_EmptyConfig
+--- PASS: TestYAMLMarshal_EmptyConfig (0.00s)
+PASS
+ok  	github.com/user/vmdev/pkg/types	0.006s

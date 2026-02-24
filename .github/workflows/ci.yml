@@ -1,0 +1,133 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.21'
+          cache: true
+
+      - name: Download dependencies
+        run: go mod download
+
+      - name: Run unit tests
+        run: go test -v -short ./...
+
+      - name: Run integration tests
+        run: go test -v -tags=integration ./tests/integration/...
+
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.21'
+          cache: true
+
+      - name: Build
+        run: go build -ldflags "-X github.com/user/vmdev/cmd.Version=ci-build" -o vmdev .
+
+      - name: Verify binary
+        run: |
+          ./vmdev --version
+
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.21'
+          cache: true
+
+      - name: Install golangci-lint
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/golangci/golangci-lint/master/install.sh | sh -s -- -b $(go env GOPATH)/bin v1.55.0
+
+      - name: Run linter
+        run: $(go env GOPATH)/bin/golangci-lint run ./...
+
+  integration:
+    name: Integration Tests (with mocks)
+    runs-on: ubuntu-latest
+    needs: [test, build]
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.21'
+          cache: true
+
+      - name: Create mock nix binaries
+        run: |
+          mkdir -p $HOME/bin
+          # Create mock nix
+          cat > $HOME/bin/nix << 'EOF'
+          #!/bin/bash
+          case "$1" in
+            --version)
+              echo "nix (Nix) 2.20.1"
+              ;;
+            run)
+              exit 0
+              ;;
+            build)
+              exit 0
+              ;;
+            *)
+              exit 0
+              ;;
+          esac
+          EOF
+          chmod +x $HOME/bin/nix
+
+          # Create mock pgrep
+          cat > $HOME/bin/pgrep << 'EOF'
+          #!/bin/bash
+          exit 1
+          EOF
+          chmod +x $HOME/bin/pgrep
+
+          # Create mock pkill
+          cat > $HOME/bin/pkill << 'EOF'
+          #!/bin/bash
+          exit 0
+          EOF
+          chmod +x $HOME/bin/pkill
+
+          echo "$HOME/bin" >> $GITHUB_PATH
+
+      - name: Run full integration tests
+        run: go test -v ./tests/integration/...
+
+      - name: Run all tests including integration
+        run: go test -v ./...

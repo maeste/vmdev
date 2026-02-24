@@ -1,0 +1,4 @@
+./vm.go
+./secrets_test.go
+./vm_bench_test.go
+./vm_test.go
