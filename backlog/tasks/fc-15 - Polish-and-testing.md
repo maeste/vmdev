@@ -1,10 +1,10 @@
 ---
 id: FC-15
 title: Polish and testing
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-02-24 21:11'
-updated_date: '2026-02-24 21:55'
+updated_date: '2026-02-25 17:45'
 labels: []
 milestone: m-5
 dependencies: []
@@ -49,6 +49,4 @@ dependencies: []
 - [ ] #3 Bash completions work for vmdev commands
 - [ ] #4 README.md documents all workflows
 <!-- SECTION:DESCRIPTION:END -->
-
-<!-- AC:END -->
 <!-- AC:END -->

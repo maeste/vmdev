@@ -55,7 +55,12 @@
       "Bash(~/bin/firecracker:*)",
       "WebFetch(domain:raw.githubusercontent.com)",
       "Bash(head:*)",
-      "Bash(sudo apt-get:*)"
+      "Bash(sudo apt-get:*)",
+      "Bash(go mod:*)",
+      "Bash(go get:*)",
+      "Bash(./vmdev:*)",
+      "Bash(sleep 5:*)",
+      "Bash(go vet:*)"
     ]
   },
   "sandbox": {

@@ -1,10 +1,10 @@
 ---
 id: FC-10
 title: Implement VM stop command
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-02-24 21:10'
-updated_date: '2026-02-24 21:55'
+updated_date: '2026-02-25 17:07'
 labels: []
 milestone: m-2
 dependencies: []
@@ -37,11 +37,9 @@ In cmd/stop.go:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 `vmdev stop myvm` triggers graceful shutdown
-- [ ] #2 VM SSH session ends cleanly
-- [ ] #3 Firecracker process terminates
-- [ ] #4 Timeout (30s) triggers force kill with warning
+- [x] #1 `vmdev stop myvm` triggers graceful shutdown
+- [x] #2 VM SSH session ends cleanly
+- [x] #3 Firecracker process terminates
+- [x] #4 Timeout (30s) triggers force kill with warning
 <!-- SECTION:DESCRIPTION:END -->
-
-<!-- AC:END -->
 <!-- AC:END -->

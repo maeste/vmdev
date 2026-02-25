@@ -1,0 +1,8 @@
+{
+  "name": "sandbox",
+  "description": "Minimal sandbox VM with Ubuntu",
+  "kernel_path": "assets/kernel/vmlinux",
+  "rootfs_path": "assets/rootfs/rootfs.squashfs",
+  "vcpus": 1,
+  "memory_mib": 512
+}

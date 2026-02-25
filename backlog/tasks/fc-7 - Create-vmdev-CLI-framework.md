@@ -1,10 +1,10 @@
 ---
 id: FC-7
 title: Create vmdev CLI framework
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-02-24 21:10'
-updated_date: '2026-02-24 21:54'
+updated_date: '2026-02-25 16:39'
 labels: []
 milestone: m-1
 dependencies: []
@@ -65,11 +65,9 @@ vmdev/
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 `go build -o vmdev` produces working binary
-- [ ] #2 `vmdev --help` shows available commands
-- [ ] #3 `vmdev version` works
-- [ ] #4 Directory structure created at ~/vmdev/
+- [x] #1 `go build -o vmdev` produces working binary
+- [x] #2 `vmdev --help` shows available commands
+- [x] #3 `vmdev version` works
+- [x] #4 Directory structure created at ~/vmdev/
 <!-- SECTION:DESCRIPTION:END -->
-
-<!-- AC:END -->
 <!-- AC:END -->

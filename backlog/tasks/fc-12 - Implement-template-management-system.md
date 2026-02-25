@@ -1,10 +1,10 @@
 ---
 id: FC-12
 title: Implement template management system
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-02-24 21:10'
-updated_date: '2026-02-24 21:55'
+updated_date: '2026-02-25 17:35'
 labels: []
 milestone: m-3
 dependencies: []
@@ -52,6 +52,4 @@ In cmd/template/delete.go:
 - [ ] #3 `vmdev template show work` displays template config
 - [ ] #4 `vmdev template delete work` removes template
 <!-- SECTION:DESCRIPTION:END -->
-
-<!-- AC:END -->
 <!-- AC:END -->

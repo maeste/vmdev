@@ -1,10 +1,10 @@
 ---
 id: FC-11
 title: Implement VM management commands
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-02-24 21:10'
-updated_date: '2026-02-24 21:55'
+updated_date: '2026-02-25 17:16'
 labels: []
 milestone: m-2
 dependencies: []
@@ -49,6 +49,4 @@ In cmd/info.go:
 - [ ] #3 `vmdev ssh myvm` opens SSH session
 - [ ] #4 `vmdev info myvm` shows detailed VM info
 <!-- SECTION:DESCRIPTION:END -->
-
-<!-- AC:END -->
 <!-- AC:END -->

@@ -1,10 +1,10 @@
 ---
 id: FC-13
 title: Implement config sync system
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-02-24 21:10'
-updated_date: '2026-02-24 21:55'
+updated_date: '2026-02-25 17:40'
 labels: []
 milestone: m-3
 dependencies: []
@@ -47,6 +47,4 @@ In cmd/publish.go:
 - [ ] #3 Create from template gets latest config
 - [ ] #4 Config injection works at start time
 <!-- SECTION:DESCRIPTION:END -->
-
-<!-- AC:END -->
 <!-- AC:END -->

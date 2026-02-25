@@ -1,10 +1,10 @@
 ---
 id: FC-9
 title: Implement VM start command
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-02-24 21:10'
-updated_date: '2026-02-24 21:54'
+updated_date: '2026-02-25 17:01'
 labels: []
 milestone: m-2
 dependencies: []
@@ -41,11 +41,9 @@ In cmd/start.go:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 `vmdev start myvm` boots VM in < 1 second
-- [ ] #2 SSH accessible on assigned port
-- [ ] #3 VM has network connectivity
-- [ ] #4 `vmdev start` fails if VM already running
+- [x] #1 `vmdev start myvm` boots VM in < 1 second
+- [x] #2 SSH accessible on assigned port
+- [x] #3 VM has network connectivity
+- [x] #4 `vmdev start` fails if VM already running
 <!-- SECTION:DESCRIPTION:END -->
-
-<!-- AC:END -->
 <!-- AC:END -->

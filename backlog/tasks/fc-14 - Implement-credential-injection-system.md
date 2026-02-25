@@ -1,10 +1,10 @@
 ---
 id: FC-14
 title: Implement credential injection system
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-02-24 21:11'
-updated_date: '2026-02-24 21:55'
+updated_date: '2026-02-25 17:43'
 labels: []
 milestone: m-4
 dependencies: []
@@ -49,6 +49,4 @@ In cmd/start.go:
 - [ ] #3 Credentials NOT written to VM disk
 - [ ] #4 Different VMs can use different credentials
 <!-- SECTION:DESCRIPTION:END -->
-
-<!-- AC:END -->
 <!-- AC:END -->

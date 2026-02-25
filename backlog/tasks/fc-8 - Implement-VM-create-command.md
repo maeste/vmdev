@@ -1,10 +1,10 @@
 ---
 id: FC-8
 title: Implement VM create command
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-02-24 21:10'
-updated_date: '2026-02-24 21:54'
+updated_date: '2026-02-25 16:44'
 labels: []
 milestone: m-2
 dependencies: []
@@ -39,11 +39,9 @@ In cmd/create.go:
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 `vmdev create myvm --template sandbox` creates VM in ~/vmdev/vms/myvm/
-- [ ] #2 VM config.json is created with unique port
-- [ ] #3 Template .claude/ is copied to VM
-- [ ] #4 Error if VM name already exists
+- [x] #1 `vmdev create myvm --template sandbox` creates VM in ~/vmdev/vms/myvm/
+- [x] #2 VM config.json is created with unique port
+- [x] #3 Template .claude/ is copied to VM
+- [x] #4 Error if VM name already exists
 <!-- SECTION:DESCRIPTION:END -->
-
-<!-- AC:END -->
 <!-- AC:END -->
