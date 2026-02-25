@@ -1,6 +1,0 @@
-./concurrency_test.go
-./error_test.go
-./helpers_test.go
-./skills_test.go
-./template_test.go
-./vm_lifecycle_test.go
